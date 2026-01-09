@@ -1,0 +1,63 @@
+{
+  "name": "ssr-editor",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Starter project for DV1677 JSRamverk",
+  "main": "index.js",
+  "scripts": {
+    "test": "nyc --all --reporter=html --reporter=text --reporter=clover mocha --exit --timeout 10000",
+    "start": "node app.mjs"
+  },
+  "nyc": {
+    "extension": [
+      ".js",
+      ".mjs"
+    ],
+    "include": [
+      "**/*.js",
+      "**/*.mjs",
+      "*.js",
+      "*.mjs"
+    ],
+    "exclude": [
+      "**/*.test.js",
+      "**/*.test.mjs",
+      "node_modules/**"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@apollo/server": "^5.0.0",
+    "@as-integrations/express5": "^1.1.2",
+    "@sendgrid/mail": "^8.1.6",
+    "bcrypt": "^6.0.0",
+    "chai": "^6.0.1",
+    "chai-http": "^5.1.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "graphql": "^16.11.0",
+    "jsdom": "^27.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mocha": "^11.7.2",
+    "mongoose": "^8.18.2",
+    "morgan": "^1.10.0",
+    "nodemon": "^3.1.10",
+    "socket.io": "^4.8.1",
+    "socketio-jwt": "^4.6.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.2.1",
+    "nyc": "^17.1.0"
+  },
+  "optionalDependencies": {
+    "bufferutil": "^4.0.9",
+    "utf-8-validate": "^6.0.5"
+  }
+}
